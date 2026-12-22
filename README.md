@@ -14,6 +14,19 @@ This repository documents my hands-on cybersecurity experience, academic project
 
 My goal is to demonstrate not only my technical knowledge, but also my ability to analyze security risks, troubleshoot systems, identify vulnerabilities, implement security controls, and document technical solutions.
 
+## Featured Projects
+
+### Windows System Hardening Using Group Policy
+
+A hands-on Windows security project demonstrating endpoint hardening, Group Policy configuration, administrative restrictions, and security documentation in an authorized virtual lab environment.
+
+**Tools:** Windows, Group Policy, GNS3
+
+[View Project Documentation](./windows-system-hardening/group-policy-hardening/README.md)
+
+---
+
+
 ## Portfolio Categories
 
 | Category | Focus Areas |
