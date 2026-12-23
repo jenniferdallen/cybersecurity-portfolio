@@ -34,7 +34,7 @@ The objective was to strengthen workstation security by implementing administrat
 | Hide specified Control Panel items | Restricts access to selected system configuration settings. |
 | Remove Task Manager | Limits access to process management functionality. |
 | Remove Recycle Bin icon from desktop | Restricts direct desktop access to the Recycle Bin. |
-| Disable delete notifications | Standardizes selected user-interface behavior. |
+| Disable delete notifications on all volumes | Modifies storage-level delete notification (TRIM) behavior. |
 | Turn off printing over HTTP | Disables an unnecessary network printing capability. |
 
 ## Implementation Process
@@ -84,6 +84,15 @@ I also learned that security configurations must be evaluated against organizati
 - Explore additional endpoint security controls.
 - Document security and usability trade-offs.
 - Develop a repeatable Windows hardening checklist.
+
+## Supporting Evidence and Documentation
+
+Additional documentation describing the Group Policy configurations implemented during this project is available below.
+
+[View Group Policy Configuration Evidence](./screenshots/README.md)
+
+Supporting screenshots are pending review for public sharing.
+
 
 ## Academic and Ethical Notice
 
