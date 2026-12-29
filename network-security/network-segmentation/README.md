@@ -141,7 +141,9 @@ Security controls must be evaluated according to their intended scope, operation
 
 Configuration screenshots and security testing results were captured during the authorized academic lab.
 
-Supporting screenshots are pending review and sanitization for public sharing.
+The supporting evidence includes 12 screenshots documenting firewall configurations, network connectivity testing, FTP permissions, extended ACL implementation, interface verification, and security control validation.
+
+[View Supporting Evidence and Screenshots](./screenshots/README.md)
 
 ## Academic and Ethical Notice
 
