@@ -26,6 +26,15 @@ A hands-on Windows security project demonstrating endpoint hardening, Group Poli
 
 ---
 
+### Network Segmentation and Access Control Using Cisco Packet Tracer
+
+A hands-on network security project demonstrating network segmentation, host-based firewall configurations, least-privilege permissions, extended access control lists (ACLs), and security validation within a simulated enterprise network.
+
+**Tools:** Cisco Packet Tracer, Cisco IOS CLI, ACLs, Host-Based Firewalls
+
+[View Project Documentation](./network-security/network-segmentation/README.md)
+
+---
 
 ## Portfolio Categories
 
